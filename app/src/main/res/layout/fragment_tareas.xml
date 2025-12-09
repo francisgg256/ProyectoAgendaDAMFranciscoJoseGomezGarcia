@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvTareasTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tareas_title"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <SearchView
+        android:id="@+id/searchTareas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:queryHint="@string/tareas_search_hint"
+        app:layout_constraintTop_toBottomOf="@id/tvTareasTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etTareaTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/tareas_titulo_hint"
+        app:layout_constraintTop_toBottomOf="@id/searchTareas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etTareaDescripcion"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="@string/tareas_descripcion_hint"
+        android:minLines="2"
+        android:maxLines="4"
+        app:layout_constraintTop_toBottomOf="@id/etTareaTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvPrioridadLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tareas_prioridad"
+        app:layout_constraintTop_toBottomOf="@id/etTareaDescripcion"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <Spinner
+        android:id="@+id/spPrioridad"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/etTareaDescripcion"
+        app:layout_constraintStart_toEndOf="@id/tvPrioridadLabel"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvUrgenciaLabelTarea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tareas_urgencia"
+        app:layout_constraintTop_toBottomOf="@id/tvPrioridadLabel"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="8dp"/>
+
+    <SeekBar
+        android:id="@+id/seekUrgenciaTarea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:max="10"
+        app:layout_constraintTop_toBottomOf="@id/tvPrioridadLabel"
+        app:layout_constraintStart_toEndOf="@id/tvUrgenciaLabelTarea"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/tvUrgenciaValorTarea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tareas_urgencia_valor_default"
+        app:layout_constraintTop_toBottomOf="@id/seekUrgenciaTarea"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp"/>
+
+    <CheckBox
+        android:id="@+id/cbCompletada"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tareas_completada"
+        app:layout_constraintTop_toBottomOf="@id/tvUrgenciaValorTarea"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="4dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgTipoTarea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/cbCompletada"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp">
+
+        <RadioButton
+            android:id="@+id/rbTipoPersonal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_tipo_personal"/>
+
+        <RadioButton
+            android:id="@+id/rbTipoTrabajo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_tipo_trabajo"/>
+    </RadioGroup>
+
+    <LinearLayout
+        android:id="@+id/layoutBotonesTarea"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/rgTipoTarea"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnCrearTarea"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_btn_crear"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnActualizarTarea"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_btn_actualizar"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnBorrarTarea"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_btn_borrar"
+            android:layout_weight="1"/>
+
+        <Button
+            android:id="@+id/btnCompartirTarea"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/tareas_btn_compartir"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTareas"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/layoutBotonesTarea"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginTop="8dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

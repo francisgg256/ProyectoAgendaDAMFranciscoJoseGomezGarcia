@@ -3,15 +3,40 @@
     <string name="login_title">Inicio de sesión</string>
     <string name="login_username">Usuario</string>
     <string name="login_password">Contraseña</string>
-    <string name="login_button">Entrar</string>
-
+    <string name="login_recordar">Recordar sesión</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_register_button">Registrar nuevo usuario</string>
     <string name="menu_perfil">Perfil</string>
     <string name="menu_preferencias">Preferencias</string>
     <string name="menu_api">API</string>
     <string name="menu_tareas">Tareas</string>
-
-    <string name="fragment_perfil_title">Perfil del usuario</string>
-    <string name="fragment_preferencias_title">Preferencias</string>
-    <string name="fragment_api_title">Consumo de API</string>
-    <string name="fragment_tareas_title">Gestión de tareas</string>
+    <string name="perfil_title">Perfil del usuario</string>
+    <string name="perfil_usuario_label">Usuario:</string>
+    <string name="perfil_usuario_placeholder">-</string>
+    <string name="perfil_nombre">Nombre completo</string>
+    <string name="perfil_nombre_hint">Introduce tu nombre completo</string>
+    <string name="perfil_email">Email</string>
+    <string name="perfil_email_hint">Introduce tu email</string>
+    <string name="perfil_guardar">Guardar cambios</string>
+    <string name="pref_title">Preferencias</string>
+    <string name="pref_modo_oscuro">Modo oscuro</string>
+    <string name="pref_urgencia">Nivel de urgencia por defecto</string>
+    <string name="pref_urgencia_valor_default">Urgencia: 0</string>
+    <string name="pref_guardar">Guardar preferencias</string>
+    <string name="tareas_title">Gestión de tareas</string>
+    <string name="tareas_search_hint">Buscar por título</string>
+    <string name="tareas_titulo_hint">Título de la tarea</string>
+    <string name="tareas_descripcion_hint">Descripción</string>
+    <string name="tareas_prioridad">Prioridad</string>
+    <string name="tareas_urgencia">Urgencia</string>
+    <string name="tareas_urgencia_valor_default">Urgencia: 0</string>
+    <string name="tareas_completada">Completada</string>
+    <string name="tareas_btn_crear">Crear</string>
+    <string name="tareas_btn_actualizar">Actualizar</string>
+    <string name="tareas_btn_borrar">Borrar</string>
+    <string name="api_title">Datos de la API</string>
+    <string name="tareas_btn_compartir">Compartir</string>
+    <string name="tareas_tipo_personal">Personal</string>
+    <string name="tareas_tipo_trabajo">Trabajo</string>
+    <string name="perfil_imagen_desc">Imagen de perfil del usuario</string>
 </resources>

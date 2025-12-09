@@ -4,6 +4,7 @@ import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
+import androidx.room.Update
 import com.example.proyectoagendadamfranciscojosegomezgarcia.model.Usuario
 
 
@@ -18,4 +19,8 @@ interface UsuarioDao {
 
     @Query("SELECT * FROM usuarios WHERE nombreUsuario = :nombre LIMIT 1")
     suspend fun obtenerPorNombre(nombre: String): Usuario?
+
+    @Update
+    suspend fun actualizarUsuario(usuario: Usuario)
 }
+
