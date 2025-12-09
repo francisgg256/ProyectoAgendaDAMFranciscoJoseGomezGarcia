@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">ProyectoAgendaDAMFranciscoJoseGomezGarcia</string>
+    <string name="login_title">Inicio de sesión</string>
+    <string name="login_username">Usuario</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_button">Entrar</string>
+
+    <string name="menu_perfil">Perfil</string>
+    <string name="menu_preferencias">Preferencias</string>
+    <string name="menu_api">API</string>
+    <string name="menu_tareas">Tareas</string>
+
+    <string name="fragment_perfil_title">Perfil del usuario</string>
+    <string name="fragment_preferencias_title">Preferencias</string>
+    <string name="fragment_api_title">Consumo de API</string>
+    <string name="fragment_tareas_title">Gestión de tareas</string>
 </resources>
