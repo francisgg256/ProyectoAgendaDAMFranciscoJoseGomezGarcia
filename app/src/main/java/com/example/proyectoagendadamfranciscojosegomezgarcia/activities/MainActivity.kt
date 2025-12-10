@@ -23,7 +23,6 @@ class MainActivity : AppCompatActivity() {
 
         nombreUsuario = intent.getStringExtra("nombre_usuario")
 
-        // Fragment por defecto (por ejemplo tareas)
         mostrarFragmentTareas()
 
         val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNavigationView)
